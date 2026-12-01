@@ -60,7 +60,7 @@ python $root/stage1/sort_hypo_files.py \
 
 
 PYTHONPATH=$root \
-python $root/stage1/de_romanize_w_api.py \
+python $root/stage1/de_romanize_w_gpt_api.py \
     --gt_label $manifest_pth/test.wrd \
     --target_lang $target_lang \
     --lang $lang \
